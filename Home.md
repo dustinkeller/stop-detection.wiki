@@ -7,10 +7,12 @@
 * Allow for visualization of collected data to understand traffic patterns
 
 # Contributors/Team Members
+Below are the individuals who have contributed to the software and hardware for this project.
 ## Software
 * [Syed Alif](https://github.com/syedalif)
 * [Matthew Chaves](https://github.com/BeamBounty)
 * [Dustin Keller](https://github.com/dustinkeller)
 ## Hardware
 * Alfred Ulaj
-
+## Advisor
+* Abhilasha Tibrewal
